@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Everything I Felt by Sunday Letter — neoclassical cinematic album, lyrics and merchandise.">
+        <title>The Album | Everything I Felt — Sunday Letter</title>
+        <link rel="stylesheet" href="style.css">
+        <script defer src="site.js"></script>
+    </head>
+    <body class="album-page">
+        <!-- Shared navigation -->
+        <a class="skip" href="#main">Skip to content</a>
+        <header>
+            <a class="brand" href="index.html">Sunday Letter</a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">
+                    <svg aria-hidden="true" viewBox="0 0 24 24">
+                        <path d="M3 11 12 3 21 11M5 10v11h5v-7h4v7h5V10" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5" />
+                    </svg>
+                    Home
+                </a>
+                <a aria-current="page" href="album.html">
+                    <span class="little-eyes" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                    </span>
+                    The Album
+                </a>
+                <a href="merch.html">
+                    <svg aria-hidden="true" viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" fill="none" r="10" stroke="currentColor" />
+                        <circle cx="12" cy="12" fill="none" r="7" stroke="currentColor" />
+                        <circle cx="12" cy="12" fill="currentColor" r="3.5" />
+                        <circle cx="12" cy="12" fill="#381416" r="1" />
+                    </svg>
+                    Shop
+                </a>
+            </nav>
+        </header>
+        <main id="main">
+            <!-- Journey -->
+            <section class="split journey">
+                <div aria-hidden="true" class="floating-eyes exit-eyes">
+                    <img alt="" src="images/mini-1.png">
+                    <img alt="" src="images/mini-2.png">
+                    <img alt="" src="images/mini-3.png">
+                    <img alt="" src="images/mini-4.png">
+                    <img alt="" src="images/mini-5.png">
+                    <img alt="" src="images/mini-1.png">
+                    <img alt="" src="images/mini-2.png">
+                    <img alt="" src="images/mini-3.png">
+                </div>
+                <div>
+                    <p class="eyebrow">Everything I Felt</p>
+                    <h1>The Journey</h1>
+                    <p>Eight songs trace the things we could not say, the people we could not keep, and the feelings that made us who we are.</p>
+                    <a class="button" href="#lyrics">Check out lyrics ↓</a>
+                </div>
+                <img alt="Everything I Felt album cover by Sunday Letter" class="cover" src="images/everything-i-felt-cover.jpg">
+            </section>
+            <!-- Listening room and track selection -->
+            <section class="listening" id="listening">
+                <div class="center">
+                    <p class="eyebrow">Eight tracks · Eight emotions</p>
+                    <h2>The Listening Room</h2>
+                    <p>Select a track to discover its story.</p>
+                </div>
+                <div class="listening-layout">
+                    <ol class="tracklist">
+                        <li>
+                            <button aria-pressed="true" class="track-select" data-index="0" type="button">
+                                <span class="track-no">01</span>
+                                <span>Unspoken</span>
+                                <span aria-hidden="true">→</span>
+                            </button>
+                        </li>
+                        <li>
+                            <button aria-pressed="false" class="track-select" data-index="1" type="button">
+                                <span class="track-no">02</span>
+                                <span>Through My Eyes</span>
+                                <span aria-hidden="true">→</span>
+                            </button>
+                        </li>
+                        <li>
+                            <button aria-pressed="false" class="track-select" data-index="2" type="button">
+                                <span class="track-no">03</span>
+                                <span>Almost Forever</span>
+                                <span aria-hidden="true">→</span>
+                            </button>
+                        </li>
+                        <li>
+                            <button aria-pressed="false" class="track-select" data-index="3" type="button">
+                                <span class="track-no">04</span>
+                                <span>Softly, I Break</span>
+                                <span aria-hidden="true">→</span>
+                            </button>
+                        </li>
+                        <li>
+                            <button aria-pressed="false" class="track-select" data-index="4" type="button">
+                                <span class="track-no">05</span>
+                                <span>Things We Never Said</span>
+                                <span aria-hidden="true">→</span>
+                            </button>
+                        </li>
+                        <li>
+                            <button aria-pressed="false" class="track-select" data-index="5" type="button">
+                                <span class="track-no">06</span>
+                                <span>Beautiful Strangers</span>
+                                <span aria-hidden="true">→</span>
+                            </button>
+                        </li>
+                        <li>
+                            <button aria-pressed="false" class="track-select" data-index="6" type="button">
+                                <span class="track-no">07</span>
+                                <span>Somewhere Between Us</span>
+                                <span aria-hidden="true">→</span>
+                            </button>
+                        </li>
+                        <li>
+                            <button aria-pressed="false" class="track-select" data-index="7" type="button">
+                                <span class="track-no">08</span>
+                                <span>Everything I Felt</span>
+                                <span aria-hidden="true">→</span>
+                            </button>
+                        </li>
+                    </ol>
+                    <article aria-live="polite" class="track-preview">
+                        <img alt="Everything I Felt album artwork" class="preview-cover" src="images/everything-i-felt-cover.jpg">
+                        <p class="eyebrow" id="track-number">Track 01 / 08</p>
+                        <h3 id="track-title">Unspoken</h3>
+                        <p id="track-description">A reflection on the words we hold back and the love that remains after silence.</p>
+                        <a class="button" href="https://suno.com/playlist/5692f6b1-aeff-4aa1-ae0f-a7984db04728" id="track-link">Listen on Suno ↗</a>
+                        <p class="note">Opens the album playlist; select the song there.</p>
+                    </article>
+                </div>
+            </section>
+            <!-- Expandable song lyrics -->
+            <section class="lyrics" id="lyrics">
+                <div aria-hidden="true" class="floating-eyes">
+                    <img alt="" src="images/mini-1.png">
+                    <img alt="" src="images/mini-2.png">
+                    <img alt="" src="images/mini-3.png">
+                    <img alt="" src="images/mini-4.png">
+                    <img alt="" src="images/mini-5.png">
+                    <img alt="" src="images/mini-1.png">
+                    <img alt="" src="images/mini-2.png">
+                    <img alt="" src="images/mini-3.png">
+                </div>
+                <div class="center">
+                    <p class="eyebrow">Inside the Record</p>
+                    <h2>Words we never said.</h2>
+                    <p>Open a track to read its lyrics.</p>
+                </div>
+                <div class="lyric-grid">
+                    <details class="lyric-card">
+                        <summary>
+                            <span>01</span>
+                            Unspoken
+                        </summary>
+                        <div class="lyric-text">
+                            I kept your letter folded by the door
+                            A small blue truth I couldn't give you then
+                            You asked me once what I was waiting for
+                            I said, “Nothing,” and watched  the
+                            moment end
+                            I had the words. Almost there. Then
+                            swallowed them. Into the air
+                            All the things I never told you Still are living
+                            where we part. I held silence like a shelter
+                            While it settled in my heart. If I could turn
+                            that evening over. I would let the whole
+                            truth through. But the years keep  moving
+                            forward .And my unsaid words find you
+                            Your photograph has faded at the edge I
+                            still remember how you laughed at rain I
+                            thought there'd be a softer day ahead But
+                            time kept closing every open lane
+                            I was afraid. You'd see me clear
+                            Now all I have. Is wishing you were here
+                            All the things I never told you. Still are living
+                            where we part I held silence like a shelter
+                            While it settled in my heart
+                            If you ever wondered. I loved you.
+                        </div>
+                    </details>
+                    <details class="lyric-card">
+                        <summary>
+                            <span>02</span>
+                            Through My Eyes
+                        </summary>
+                        <div class="lyric-text">
+                            You hold the cup with both your hands
+                            Like warmth can make the morning stay
+                            The window clouds, the kettle sings. And
+                            somehow this is enough today
+                            I never saw the small things shine Until
+                            you lent me your eyes. Let me see the
+                            world through your eyes. Where a cracked
+                            old bowl still keeps its place. Where the rain
+                            on the sill has a kind of grace. And a tired
+                            heart is still worth the time. Let me
+                            see the world through your eyes
+                            The coat you wear has fraying seams. You
+                            say it carries every road. A quiet laugh,
+                            a crooked frame. A hand that helps
+                            me bear the load
+                            We are not made of flawless lines
+                            Still, we belong beneath the sky
+                            Let me see the world through your eyes
+                            Where a cracked old bowl still keeps its place
+                            Where the rain on the sill has a kind of grace
+                            And a tired heart is still worth the time
+                            Let me see the world through your eyes
+                            Stay awhile, show me what you find
+                            The lovely things I passed by
+                        </div>
+                    </details>
+                    <details class="lyric-card">
+                        <summary>
+                            <span>03</span>
+                            Almost Forever
+                        </summary>
+                        <div class="lyric-text">
+                            We swore the summer had no end
+                            Your coat still hangs behind my door
+                            I keep the ticket from that train
+                            And hear your laugh across the years
+                            Almost forever, you and I
+                            A little world we thought would stay
+                            The promise broke, the love did not
+                            It mattered more than time could say
+                            We made a home from borrowed days
+                            And plans we never got to keep
+                            Now every photograph feels kind
+                            Even the ones that make me ache
+                            I won’t call it wasted, no
+                            Some things are brief and still are true
+                            Almost forever, you and I
+                            A little world we thought would stay
+                            The promise broke, the love did not
+                            It mattered more than time could say
+                            Almost forever
+                            Still enough
+                        </div>
+                    </details>
+                    <details class="lyric-card">
+                        <summary>
+                            <span>04</span>
+                            Softly, I Break
+                        </summary>
+                        <div class="lyric-text">
+                            I pin my smile in place. While the
+                            room asks how I am. I say, “Fine,”
+                            and fold the day. Like a note
+                            inside my hand
+                            No one sees the seams I keep
+                            them neat
+                            Softly, I break. Quiet as snow on
+                            a sleeve. Still, in the fracture, a
+                            tender thing wakes. A small piece
+                            of me I can keep. Softly, I break
+                            And beauty stays near
+                            At the sink, I let the water run. Till my
+                            face comes back to me. There’s a
+                            kindness in these shaking hands.
+                            They’ve carried what they
+                            couldn’t speak
+                            I’m not healed, not whole
+                            But I’m here, and that is something
+                            Softly, I break. Quiet as snow on a sleeve
+                            Still, in the fracture, a tender thing wakes
+                            A small piece of me I can keep.
+                            Softly, I break. And beauty stays near.
+                        </div>
+                    </details>
+                    <details class="lyric-card">
+                        <summary>
+                            <span>05</span>
+                            Things We Never Said
+                        </summary>
+                        <div class="lyric-text">
+                            I found your letter folded in a book,
+                            The page still blank where courage
+                            should have been.
+                            I almost called, then watched the
+                            evening pass,
+                            As if the hours could say what we
+                            could not.
+                            These are the things we never said,
+                            The soft goodbyes we left unsaid.
+                            Your side of town, my quiet room,
+                            Two hearts learning how to make more room.
+                            I kept the envelope, not the ache,
+                            And let the seasons loosen every thread.
+                            I thought, perhaps, you’d turn
+                            around someday,
+                            No, I was waiting for a word instead.
+                            Some doors close gently, without a sound,
+                            Some questions settle, still unbound.
+                            These are the things we never said,
+                            The soft goodbyes we left unsaid.
+                            I wish you well, though I still know,
+                            Not every ending tells us where to go
+                        </div>
+                    </details>
+                    <details class="lyric-card">
+                        <summary>
+                            <span>06</span>
+                            Beautiful Strangers
+                        </summary>
+                        <div class="lyric-text">
+                            You held the door, I held your gaze,
+                            Two quiet lives crossed in the rain.
+                            A paper bag, a borrowed smile,
+                            Then you were gone in half a mile.
+                            Still, something in that passing grace
+                            Made room inside my hurried day.
+                            Beautiful strangers, stories unwritten,
+                            Brief as a breath, yet softly they stay.
+                            A kindness given, a heart made lighter,
+                            Somewhere our paths keep turning away.
+                            A woman hummed beside the train,
+                            A child waved through a windowpane.
+                            I’ll never know the roads they roam,
+                            Or what they carry back toward home.
+                            Perhaps we leave a little light
+                            In hands we’ll never hold again.
+                            Beautiful strangers, stories unwritten,
+                            Brief as a breath, yet softly they stay.
+                            A kindness given, a heart made lighter,
+                            Somewhere our paths keep turning away.
+                            And years from now, I may recall
+                            That passing face, and feel it all.
+                        </div>
+                    </details>
+                    <details class="lyric-card">
+                        <summary>
+                            <span>07</span>
+                            Somewhere Between Us
+                        </summary>
+                        <div class="lyric-text">
+                            I held your name like a candle in wind,
+                            watching the flame lean, then bend, then
+                            thin. Every promise we made turned to
+                            dust in my hands, still I reached for the
+                            warmth where your touch used to stand.
+                            We were fire and water, two hearts out of
+                            time, trying to keep each other while losing
+                            our own minds.
+                            Somewhere between us, the silence grew
+                            loud. Love didn’t leave all at once it just
+                            slipped through the crowd. I gave you my
+                            forever, you gave me goodbye. Now I’m
+                            learning how to live with the ghost of
+                            your eyes.
+                            Your shadow still lingers inside every room,
+                            a quiet reminder of what we once knew.
+                            I wear your memory like a scar on my skin,
+                            beautiful enough to hurt, too deep to forget.
+                            If love was a war, we both lost the fight.
+                            But somewhere beneath all the pain, your
+                            light still feels right.
+                            Somewhere between us, there’s a place
+                            we can’t reach. A thousand words left
+                            unsaid, a thousand dreams out of reach.
+                            I’ll carry your name until the day I don’t.
+                            Some loves don’t disappear
+                            they just become what we’re made of.
+                        </div>
+                    </details>
+                    <details class="lyric-card">
+                        <summary>
+                            <span>08</span>
+                            Everything I Felt
+                        </summary>
+                        <div class="lyric-text">
+                            I held the light, I held the ache, Every
+                            goodbye, every mistake. Love left marks
+                            I couldn’t hide, Still it taught my heart to rise.
+                            Every tear became a stream, Carving strength
+                            inside the seam. What I lost, what I became,
+                            Nothing ever stayed the same.
+                            Everything I felt made me, Every scar, every
+                            memory.Joy and sorrow, side by side, Both
+                            became my guiding light. Everything I lived
+                            through, Every dream, every truth.I am
+                            more than what I’ve known Every
+                            feeling shaped my soul.
+                            I don’t fear the dark anymore, It opened
+                            doors I’d never seen before. Every ending
+                            set me free, Every wound became
+                            part of me.
+                            Everything I felt made me, Every heartbeat,
+                            every plea. Love and loss, the highs, the lows,
+                            Together is the way it goes. Everything I’ve
+                            ever been, Every place I’ve ever been.
+                            Now I stand, complete, alive Every feeling
+                            helped me thrive.
+                            Everything I felt…    Made me
+                        </div>
+                    </details>
+                </div>
+            </section>
+            <!-- Album credits -->
+            <section class="center credits">
+                <h2>Album Credits</h2>
+                <p>Sunday Letter is a fictional artist created by Lina Z Mohammed.</p>
+                <p>All design, artwork, typography, creative direction and website design by Lina Z Mohammed.</p>
+                <p>Sunday Letter Records · Velvet Note Distribution · 2026</p>
+                <img alt="Everything I Felt printed album insert and lyrics" class="insert" src="images/everything-i-felt-insert.jpg">
+            </section>
+            <!-- Designer contact links -->
+            <section class="center connect">
+                <p class="eyebrow">Behind the album</p>
+                <h2>Connect with me</h2>
+                <p>Lina Z Mohammed · Designer &amp; creative director</p>
+                <div class="actions">
+                    <a class="button outline contact-link" href="https://www.linkedin.com/in/lina-zainalabdeen-958a66340/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                    <a class="button outline contact-link" href="mailto:linazmwz@gmail.com">linazmwz@gmail.com</a>
+                </div>
+            </section>
+        </main>
+        <!-- Shared footer -->
+        <footer>
+            <p>Sunday Letter · Everything I Felt</p>
+            <p>Artwork &amp; design by Lina Z Mohammed · 2026</p>
+            <a href="https://suno.com/playlist/5692f6b1-aeff-4aa1-ae0f-a7984db04728">Listen on Suno</a>
+            <p>© 2026 Sunday Letter. All rights reserved.</p>
+        </footer>
+    </body>
+</html>

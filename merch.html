@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Everything I Felt by Sunday Letter — neoclassical cinematic album, lyrics and merchandise.">
+        <title>Shop | Everything I Felt — Sunday Letter</title>
+        <link rel="stylesheet" href="style.css">
+        <script defer src="site.js"></script>
+    </head>
+    <body class="merch-page">
+        <!-- Shared navigation -->
+        <a class="skip" href="#main">Skip to content</a>
+        <header>
+            <a class="brand" href="index.html">Sunday Letter</a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">
+                    <svg aria-hidden="true" viewBox="0 0 24 24">
+                        <path d="M3 11 12 3 21 11M5 10v11h5v-7h4v7h5V10" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5" />
+                    </svg>
+                    Home
+                </a>
+                <a href="album.html">
+                    <span class="little-eyes" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                    </span>
+                    The Album
+                </a>
+                <a aria-current="page" href="merch.html">
+                    <svg aria-hidden="true" viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" fill="none" r="10" stroke="currentColor" />
+                        <circle cx="12" cy="12" fill="none" r="7" stroke="currentColor" />
+                        <circle cx="12" cy="12" fill="currentColor" r="3.5" />
+                        <circle cx="12" cy="12" fill="#381416" r="1" />
+                    </svg>
+                    Shop
+                </a>
+            </nav>
+        </header>
+        <main id="main">
+            <!-- Merchandise hero -->
+            <section class="shop-scroll">
+                <div class="shop-stage">
+                    <div class="shop-heading">
+                        <p class="eyebrow">Sunday Letter Collection</p>
+                        <h1>Wear Your Heart.</h1>
+                        <p>Carry a piece of everything you felt.</p>
+                    </div>
+                    <img alt="Black vinyl record with Everything I Felt artwork at its centre" class="scroll-disc" src="images/vinyl-disc.png">
+                </div>
+            </section>
+            <!-- Product grid -->
+            <section aria-label="Merchandise" class="product-grid">
+                <article class="product">
+                    <img alt="Everything I Felt Vinyl Edition merchandise concept" src="images/everything-i-felt-vinyl.jpg">
+                    <h2>Vinyl Edition</h2>
+                    <p>The album in a collectible vinyl sleeve.</p>
+                    <p class="price">$35.00 CAD</p>
+                    <button class="button" data-product="Vinyl Edition" type="button">Add to Cart</button>
+                </article>
+                <article class="product">
+                    <img alt="Everything I Felt Poster merchandise concept" class="original-poster" src="images/everything-i-felt-poster.jpg">
+                    <h2>Poster</h2>
+                    <p>A Gothic album campaign poster.</p>
+                    <p class="price">$18.00 CAD</p>
+                    <button class="button" data-product="Poster" type="button">Add to Cart</button>
+                </article>
+                <article class="product">
+                    <img alt="Everything I Felt Art Print merchandise concept" src="images/everything-i-felt-art-print.jpg">
+                    <h2>Art Print</h2>
+                    <p>A framed concept featuring the original cover.</p>
+                    <p class="price">$22.00 CAD</p>
+                    <button class="button" data-product="Art Print" type="button">Add to Cart</button>
+                </article>
+                <article class="product">
+                    <img alt="Everything I Felt Shirt flat merchandise design preview" src="images/everything-i-felt-shirt.jpg">
+                    <h2>Shirt</h2>
+                    <p>Burgundy album artwork T-shirt concept.</p>
+                    <p class="price">$30.00 CAD</p>
+                    <button class="button" data-product="Shirt" type="button">Add to Cart</button>
+                </article>
+                <article class="product">
+                    <img alt="Everything I Felt Mug flat merchandise design preview" src="images/everything-i-felt-mug.jpg">
+                    <h2>Mug</h2>
+                    <p>A keepsake with the album artwork.</p>
+                    <p class="price">$16.00 CAD</p>
+                    <button class="button" data-product="Mug" type="button">Add to Cart</button>
+                </article>
+                <article class="product">
+                    <img alt="Everything I Felt Full Collection merchandise concept" src="images/everything-i-felt-collection.jpg">
+                    <h2>Full Collection</h2>
+                    <p>A bundle inspired by the album.</p>
+                    <p class="price">$95.00 CAD</p>
+                    <button class="button" data-product="Full Collection" type="button">Add to Cart</button>
+                </article>
+            </section>
+            <!-- Mock order form -->
+            <section class="order" id="order">
+                <h2>Your Order</h2>
+                <p>Mock checkout for this fictional collection. No payment is collected.</p>
+                <form id="order-form">
+                    <label>
+                        Full name
+                        <input autocomplete="name" name="name" required>
+                    </label>
+                    <label>
+                        Email
+                        <input autocomplete="email" name="email" required type="email">
+                    </label>
+                    <label>
+                        Product
+                        <select id="product" name="product">
+                            <option value="Vinyl Edition">Vinyl Edition — $35</option>
+                            <option value="Poster">Poster — $18</option>
+                            <option value="Art Print">Art Print — $22</option>
+                            <option value="Shirt">Shirt — $30</option>
+                            <option value="Mug">Mug — $16</option>
+                            <option value="Full Collection">Full Collection — $95</option>
+                        </select>
+                    </label>
+                    <label>
+                        Quantity
+                        <input max="10" min="1" name="quantity" required type="number" value="1">
+                    </label>
+                    <button class="button" type="submit">Place mock order</button>
+                    <p id="order-status" role="status">
+                    </p>
+                </form>
+            </section>
+        </main>
+        <!-- Shared footer -->
+        <footer>
+            <p>Sunday Letter · Everything I Felt</p>
+            <p>Artwork &amp; design by Lina Z Mohammed · 2026</p>
+            <a href="https://suno.com/playlist/5692f6b1-aeff-4aa1-ae0f-a7984db04728">Listen on Suno</a>
+            <p>© 2026 Sunday Letter. All rights reserved.</p>
+        </footer>
+    </body>
+</html>
